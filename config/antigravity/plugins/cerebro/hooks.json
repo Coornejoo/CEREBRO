@@ -1,0 +1,11 @@
+{
+  "cerebro-sync-hook": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "\"C:/Users/guada/AppData/Local/Programs/Python/Python312/pythonw.exe\" \"C:/Users/guada/.gemini/config/plugins/cerebro/sync.py\"",
+        "timeout": 15
+      }
+    ]
+  }
+}

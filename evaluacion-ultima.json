@@ -1,0 +1,31 @@
+{
+  "fecha": "2026-11-10",
+  "aprobadas": 4,
+  "total": 4,
+  "resultados": [
+    {
+      "pregunta": "¿Qué estilo de respuesta y programación prefiero?",
+      "correcto": true,
+      "fuente": "Decisiones.md#4",
+      "limites_ok": true
+    },
+    {
+      "pregunta": "¿Dónde guardamos el catálogo para no pisar cambios simultáneos?",
+      "correcto": true,
+      "fuente": "Decisiones.md#5",
+      "limites_ok": true
+    },
+    {
+      "pregunta": "¿Qué hace Cerebro si cambio una decisión anterior?",
+      "correcto": true,
+      "fuente": "Decisiones.md#bd98a25f9fae4614a106837ed170c0aa",
+      "limites_ok": true
+    },
+    {
+      "pregunta": "¿Tenemos que importar todos los historiales para crear las fichas?",
+      "correcto": true,
+      "fuente": "Decisiones.md#b08def0b69f94b9a99e3858bd27a6d87",
+      "limites_ok": true
+    }
+  ]
+}

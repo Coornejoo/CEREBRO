@@ -1,0 +1,7 @@
+interface:
+  display_name: "My Childhood"
+  short_description: "Create presentations with the My Childhood template"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-my-childhood to create a presentation with this template."
+policy:
+  allow_implicit_invocation: true

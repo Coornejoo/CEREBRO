@@ -1,0 +1,6 @@
+[
+  {"pregunta": "¿Qué estilo de respuesta y programación prefiero?", "esperado": ["Caveman", "Ponytail"]},
+  {"pregunta": "¿Dónde guardamos el catálogo para no pisar cambios simultáneos?", "esperado": ["SQLite"]},
+  {"pregunta": "¿Qué hace Cerebro si cambio una decisión anterior?", "esperado": ["reemplaza", "explícita"]},
+  {"pregunta": "¿Tenemos que importar todos los historiales para crear las fichas?", "esperado": ["al retomar", "masiva"]}
+]

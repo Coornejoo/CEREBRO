@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite transient files
+*.sqlite-wal
+*.sqlite-shm
+*.lock
+
+# Obsidian local workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS / Secrets safeguard
+.DS_Store
+Thumbs.db
+.env
+.env.*
+auth.json
+*.pem
+*.key
