@@ -30,10 +30,11 @@ Ejecuta todo en orden y adapta todas las rutas al usuario y sistema operativo ac
 2. **uv + CocoIndex Code (`ccc`)**: instala con `uv tool install "cocoindex-code[full]"` y verifica `ccc --version` y que el Python de `cocoindex-code` tenga `sentence-transformers` con el modelo local `paraphrase-multilingual-MiniLM-L12-v2` (para `memoria.py search` y `evaluar.py` con `local_files_only=True`).
 3. **RTK (`rtk`)**: instala `rtk` en `~/.local/bin/` y agrégalo al `PATH`. Verifica `rtk --version`.
 
-### 3. Instalar configuración de Antigravity (`~/.gemini/config/`)
-1. Copia `config/antigravity/plugins/*` a `~/.gemini/config/plugins/` (`caveman`, `cerebro`, `cocoindex-code`, `grill-me`, `ponytail`, `rtk`).
-2. Copia `config/antigravity/skills/*` a `~/.gemini/config/skills/` (`editorial-upv`).
-3. Actualiza las rutas de usuario/Python/RTK/Cerebro en:
+### 3. Instalar configuración de Antigravity (`~/.gemini/`)
+1. Copia `config/antigravity/GEMINI.md` a `~/.gemini/GEMINI.md` (reglas globales del espacio de trabajo).
+2. Copia `config/antigravity/plugins/*` a `~/.gemini/config/plugins/` (`caveman`, `cerebro`, `cocoindex-code`, `grill-me`, `ponytail`, `rtk`).
+3. Copia `config/antigravity/skills/*` a `~/.gemini/config/skills/` (`editorial-upv`).
+4. Actualiza las rutas de usuario/Python/RTK/Cerebro en:
    - `~/.gemini/config/plugins/cerebro/hooks.json`
    - `~/.gemini/config/plugins/cerebro/sync.py`
    - `~/.gemini/config/plugins/cerebro/rules/AGENTS.md`

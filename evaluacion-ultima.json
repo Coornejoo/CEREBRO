@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-11-10",
-  "aprobadas": 4,
+  "fecha": "2026-12-05",
+  "aprobadas": 3,
   "total": 4,
   "resultados": [
     {
       "pregunta": "¿Qué estilo de respuesta y programación prefiero?",
-      "correcto": true,
-      "fuente": "Decisiones.md#4",
+      "correcto": false,
+      "fuente": null,
       "limites_ok": true
     },
     {
